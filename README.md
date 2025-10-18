@@ -1,11 +1,14 @@
 ## 🖼️ Preview
 
-Homepage view of the project:
+Homepage view of the project :
 
 <img width="900" height="500" alt="Home Page" src="https://github.com/user-attachments/assets/7972e8c6-bc77-401d-babf-350eda373b6c" />
 
 
 🌟 Personal Journey Website
+
+
+**Live Demo**:https://lifemoments-seven.vercel.app/
 
 
 A modern, responsive personal portfolio website showcasing life experiences through an interactive timeline. Built with cutting-edge web technologies and featuring smooth animations, this project demonstrates professional frontend development skills.
@@ -45,7 +48,7 @@ A modern, responsive personal portfolio website showcasing life experiences thro
 
 🚀 Quick Start:
      # Clone the repository
-git clone https://github.com/yourusername/personal-journey-website.git
+git clone https://github.com/nem-0r/project_life.git
 
 # Navigate to project directory
 cd personal-journey-website
